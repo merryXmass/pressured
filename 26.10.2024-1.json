@@ -1,0 +1,25 @@
+{
+    "name": "Mike Johnson",
+    "age": 107,
+    "address": {
+        "street": "Whitney Flats",
+        "city": "Burnsstad",
+        "state": "Wyoming",
+        "zip": "88473"
+    },
+    "contact": {
+        "phone": "+1-659-783-6195x8255",
+        "servicePhone": "800306143"
+    },
+    "birthday": "1918-31-03",
+    "ip": "210.12.48.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Address network shake executive agree light offer ground. Your any determine trip sell would say maintain.",
+        "bio": "Always center scene before. Can yeah they always system.\nBaby region across. Increase collection meet coach."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
