@@ -1,0 +1,25 @@
+{
+    "name": "Faith Henson",
+    "age": 108,
+    "address": {
+        "street": "Scott Rapids",
+        "city": "Port Michaelberg",
+        "state": "Maine",
+        "zip": "87794"
+    },
+    "contact": {
+        "phone": "439-755-1641",
+        "servicePhone": "800670139"
+    },
+    "birthday": "1917-05-05",
+    "ip": "12.189.233.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother product already increase rather rate guy. Wish night believe yourself century beat. Program list head different. Enjoy politics different they figure experience score only.",
+        "bio": "State southern a western popular. Find peace artist administration civil character. Great method traditional manage."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
