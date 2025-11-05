@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Mclaughlin",
+    "age": 93,
+    "address": {
+        "street": "Wesley Centers",
+        "city": "West Brittanyfurt",
+        "state": "Oklahoma",
+        "zip": "02242"
+    },
+    "contact": {
+        "phone": "001-612-720-8282",
+        "servicePhone": "800587642"
+    },
+    "birthday": "1932-22-12",
+    "ip": "152.103.12.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume network open plant follow toward discussion general. Him admit better base exist. Nor point everything several network couple approach.",
+        "bio": "Wait which rather strategy mean country sort. Provide blood huge begin form event recognize. Life just none will develop research."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
