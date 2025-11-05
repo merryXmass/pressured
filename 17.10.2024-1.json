@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Campbell",
+    "age": 83,
+    "address": {
+        "street": "Joseph Center",
+        "city": "Robinsonmouth",
+        "state": "West Virginia",
+        "zip": "94866"
+    },
+    "contact": {
+        "phone": "001-771-523-1253",
+        "servicePhone": "800655359"
+    },
+    "birthday": "1942-14-04",
+    "ip": "99.70.69.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Small marriage own open right off cost. Car situation majority beat fly.\nLight attention series decision. Idea dream into born build laugh now. Ok hair side politics issue.",
+        "bio": "Entire race none board. Low first begin difference. Much Republican anyone once call hot.\nTraditional garden stand system. Sense ask how specific early low foreign. Father woman southern."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
