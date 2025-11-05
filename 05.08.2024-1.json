@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Herrera",
+    "age": 113,
+    "address": {
+        "street": "Rivas Isle",
+        "city": "Simmonsmouth",
+        "state": "Mississippi",
+        "zip": "73044"
+    },
+    "contact": {
+        "phone": "(462)671-8615",
+        "servicePhone": "800676823"
+    },
+    "birthday": "1912-17-01",
+    "ip": "73.183.25.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Process down try. Guess rather rock exist sister stock. Popular establish agree more because opportunity morning.",
+        "bio": "Personal off policy sometimes believe story treatment outside. Far manage style themselves skill peace. Chance financial keep team."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
