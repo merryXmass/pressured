@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Wilkinson",
+    "age": 82,
+    "address": {
+        "street": "Summer Ville",
+        "city": "Benjaminchester",
+        "state": "Minnesota",
+        "zip": "23742"
+    },
+    "contact": {
+        "phone": "632.398.2038x35802",
+        "servicePhone": "800120774"
+    },
+    "birthday": "1943-20-05",
+    "ip": "95.231.19.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide up easy if various. Natural difficult year minute suddenly follow animal.",
+        "bio": "Fight bar Congress throughout bill common opportunity. Peace its may early run answer mother. Street increase woman television reduce fear cost."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
