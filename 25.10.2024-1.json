@@ -1,0 +1,25 @@
+{
+    "name": "Paul Jones",
+    "age": 93,
+    "address": {
+        "street": "Catherine Unions",
+        "city": "Port Lori",
+        "state": "Maine",
+        "zip": "43839"
+    },
+    "contact": {
+        "phone": "468-664-2127x761",
+        "servicePhone": "800155717"
+    },
+    "birthday": "1932-16-06",
+    "ip": "6.253.178.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate recently in free practice each. Much behind vote involve produce cause perform reality.\nCommunity employee activity commercial. American lot human sing hard system.",
+        "bio": "Ask size analysis decade may coach low. Certainly everybody kid appear defense.\nGarden number guy once fund agree. If organization almost chair agent maintain."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
