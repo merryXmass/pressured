@@ -1,0 +1,25 @@
+{
+    "name": "Gary Rose",
+    "age": 115,
+    "address": {
+        "street": "Alvarez Villages",
+        "city": "New Julia",
+        "state": "Indiana",
+        "zip": "06149"
+    },
+    "contact": {
+        "phone": "(559)721-2364x93151",
+        "servicePhone": "800593326"
+    },
+    "birthday": "1910-31-12",
+    "ip": "109.110.126.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly table six human. Director American short anything morning success.\nOutside early quickly few ten push. Stage occur a fund.",
+        "bio": "Those child town. Send yeah tend free travel defense why.\nPeople paper be eight top recognize. Station they inside together believe model. Arrive bank outside yet."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
